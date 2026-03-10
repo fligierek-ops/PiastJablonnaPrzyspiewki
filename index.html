@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Przyśpiewki Piast Jabłonna</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    margin: 0;
+  }
+
+  header {
+    background: linear-gradient(90deg, #0055a5, #0077d1);
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+
+  .song {
+    background-color: white;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.1s;
+  }
+
+  .song:hover {
+    transform: scale(1.02);
+  }
+
+  .song h2 {
+    margin-top: 0;
+    color: #0055a5;
+    margin-bottom: 10px;
+  }
+
+  .song p {
+    white-space: pre-line;
+    margin-bottom: 15px;
+  }
+
+  audio {
+    width: 100%;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Przyśpiewki Piast Jabłonna</h1>
+</header>
+
+<div class="container">
+  <input type="text" id="search" placeholder="Szukaj przyśpiewki..." onkeyup="filterSongs()">
+
+  <div id="songs">
+    <div class="song">
+      <h2>Kiedy umrę bracia!</h2>
+      <p>Kiedy umrę bracia nie palcie mi zniczy niech zapłoną racę to się dla mnie liczy nananananananana eeee Jabłonna nananananananana eeeee Jabłonna nanananana
+Gdy w kalendarz kopnę niech się każdy dowie chce na wieki spocząć tu w naszej Jabłonnie nananananananana eeee Jabłonna nananananananana eeeee Jabłonna nanananana
+Dwa Piasta szaliki wrzućcie mi do grobu jeden będzie dla mnie drugi wręcze Bogu nananananananana eeee Jabłonna nananananananana eeeee Jabłonna nanananana</p>
+      <audio controls>
+        <source src="audio/przyspiewka1.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>Dziś z podniesioną głową!</h2>
+      <p>Dziś z podniesioną głową barwy nosimy twe Piaścik to jest duma niech każdy o tym wie my ciągle wierzymy że przyjedzie lepszy czas że awans zdobędziemy jak za najlepszych lat</p>
+      <audio controls>
+        <source src="audio/przyspiewka2.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>Kiedy Piaścik gra!</h2>
+      <p>Kiedy Piaścik gra rozpierdala w pył nie poddawaj się ani kroku w tył lalalalala lalalalala lalalalala ani kroku w tył 15 lat już masz wygraj dla nas mecz każdy kibice wie że to ważna rzecz lalalalalalalalalalalalalalalalalala żę to ważna rzecz</p>
+      <audio controls>
+        <source src="audio/przyspiewka3.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>Najpiękniejsze barwy twe!</h2>
+      <p>Najpiękniejsze barwy twe walcz do końca nie poddawaj się o zwycięstwo dzisiaj gra duma Jabłońskiego Piaścika lalalalala...</p>
+      <audio controls>
+        <source src="audio/przyspiewka4.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>My jesteśmy Piast Jabłonna!</h2>
+      <p>My jesteśmy Piast Jabłonna, My lubimy wódkę pić, biegać walczyć strzelać gole, łapać panny za cycole lalalalala...</p>
+      <audio controls>
+        <source src="audio/przyspiewka5.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+<div class="song">
+      <h2>My fani Piaścika!</h2>
+      <p>My fani Piaścika zna nas cała liga za Piast za Nasz KS pójdziemy aż po życia kres lalalalalalalala...</p>
+      <audio controls>
+        <source src="audio/przyspiewka6.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>Glory glory alleluja!</h2>
+      <p>Glory glory alleluja Piast zwycięży nie ma chuja glory glory alleluja Jemu chwała jemu cześć x2</p>
+      <audio controls>
+        <source src="audio/przyspiewka7.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>Piaściku jesteśmy z tobą!</h2>
+      <p>Piaściku jesteśmy z Tobą, nie opuścimy Cię, nigdy Cię nie zdradzimy, bo my kochamy Cię!</p>
+      <audio controls>
+        <source src="audio/przyspiewka8.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <div class="song">
+      <h2>Piaściku nasz, kochamy Cię!</h2>
+      <p>Piaściku nasz, kochamy Cię, jesteśmy z Tobą i na dobre i na złe, Piaściku nasz, śpiewamy Ci, będziemy z Tobą, aż do końca naszych dni, Piaścik Ole, Piaścik Ole, Piaścik Ole Ole Ole Ole Oleee, Piaścik Ole, Piaścik Ole, Piaścik Ole Ole Ole Ole Ole Oleee.</p>
+      <audio controls>
+        <source src="audio/przyspiewka9.mp3" type="audio/mpeg">
+        Twoja przeglądarka nie wspiera odtwarzania audio.
+      </audio>
+    </div>
+
+    <!-- Dodaj więcej przyśpiewek według potrzeb -->
+  </div>
+</div>
+
+<script>
+function filterSongs() {
+  const input = document.getElementById('search').value.toLowerCase();
+  const songs = document.getElementById('songs').getElementsByClassName('song');
+
+  for (let i = 0; i < songs.length; i++) {
+    let title = songs[i].getElementsByTagName('h2')[0].innerText.toLowerCase();
+    let text = songs[i].getElementsByTagName('p')[0].innerText.toLowerCase();
+    if (title.includes(input) || text.includes(input)) {
+      songs[i].style.display = '';
+    } else {
+      songs[i].style.display = 'none';
+    }
+  }
+}
+</script>
+
+</body>
+</html>
